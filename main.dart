@@ -3,7 +3,8 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(const KamiVoiceChat());
 }
-
+WidgetsFlutterBinding.ensureInitialized();
+await Firebase.initializeApp();
 class KamiVoiceChat extends StatelessWidget {
   const KamiVoiceChat({super.key});
 
