@@ -20,7 +20,7 @@ class KamiVoiceChat extends StatelessWidget {
         ),
         body: const Center(
           child: Text(
-            'Welcome to Kami Voice Chat!',
+            'Welcome to my Chat app!',
             style: TextStyle(
               color: Colors.white,
               fontSize: 24,
