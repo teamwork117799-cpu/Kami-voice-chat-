@@ -10,7 +10,7 @@ class KamiVoiceChat extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Kami Voice Chat',
+      title: 'my chat app',
       theme: ThemeData.dark(),
       home: Scaffold(
         backgroundColor: const Color(0xFF170B35),
